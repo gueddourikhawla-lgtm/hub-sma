@@ -1,98 +1,73 @@
-# 🤖 Hub SMA - Ma Ressource sur les Systèmes Multi-Agents
+# Hub SMA — Ressource interactive sur les Systèmes Multi-Agents
 
-> Dashboard interactif créé pour apprendre et partager les concepts des SMA
+Dashboard web pédagogique consacré aux **systèmes multi-agents (SMA)** et à l'**intelligence artificielle distribuée** : concepts fondamentaux, types d'agents, plateforme JADE, communication entre agents et IA agentique.
 
-## 🔗 Liens
+**Site en ligne :** https://hub-sma.vercel.app
+**Projet associé :** [Hub RL](https://hub-rl.vercel.app) — Reinforcement Learning.
 
-- **🌐 Site en ligne** : [hub-sma.vercel.app](https://hub-sma.vercel.app)
-- **📊 Diagrammes interactifs** : [Voir sur Mapify](https://mapify.so/share-link/qQYaBZT3MI)
-- **💻 Code source** : GitHub
+## Concept
 
----
+Centraliser des ressources claires et structurées sur les SMA dans une plateforme visuelle et interactive, utilisable comme référence personnelle et partageable avec d'autres étudiants.
 
-## 💡 Pourquoi ce projet ?
+## Fonctionnalités
 
-Lorsque j'ai commencé à m'intéresser aux **Systèmes Multi-Agents (SMA)** et à l'**Intelligence Artificielle Distribuée**, j'ai eu beaucoup de mal à trouver des ressources claires et structurées sur le sujet.
+- 6 chapitres complets sur les concepts essentiels des SMA.
+- Schémas et visualisations interactifs.
+- Interface sombre moderne, responsive.
+- Navigation par menu entre les chapitres.
 
-**J'ai donc décidé de créer ma propre plateforme** pour :
-- 📚 Centraliser toutes les bases et concepts fondamentaux
-- 🎨 Présenter l'information de manière visuelle et interactive
-- 📖 Avoir une référence personnelle complète
-- 🌍 Partager ces connaissances avec d'autres personnes
+## Contenu
 
----
+| Chapitre | Thème | Sujets |
+|---|---|---|
+| I | Introduction | IA distribuée, évolution de l'IA, définition des SMA, applications |
+| II | Agents | Autonomie, perception, action, communication, modèle EIO |
+| III | Types d'agents | Agents réactifs, agents avec état, agents cognitifs (BDI) |
+| IV | JADE | Architecture, AMS et DF, communication ACL/FIPA |
+| V | Communication | Stigmergie, télémétrie, FIPA-ACL |
+| VI | Agentic AI | IA générative, prompt engineering, RAG, ReAct, LangChain vs LangGraph, MCP |
 
-## ✨ Fonctionnalités
+## Technologies
 
-- 🎨 **Interface moderne** : Dark mode futuriste avec Tailwind CSS
-- 📊 **6 chapitres complets** : Tous les concepts essentiels des SMA
-- 🖼️ **Schémas interactifs** : Visualisations pour mieux comprendre
-- 📱 **Responsive** : Accessible partout
-- 🚀 **Navigation intuitive** : Menu interactif
+- React 18 et Vite 5
+- Tailwind CSS 3
+- Lucide React (icônes)
+- Déploiement : Vercel
 
----
+## Structure du dépôt
 
-## 📚 Contenu
+```text
+hub-sma/
+├── index.html
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── components/
+│   ├── main.jsx
+│   └── index.css
+├── package.json
+├── vercel.json
+└── vite.config.js
+```
 
-### Chapitre I - Introduction
-- Intelligence Artificielle Distribuée (DAI)
-- Évolution de l'IA
-- Définition des SMA
-- Applications pratiques
+## Installation et lancement
 
-### Chapitre II - Agents
-- Autonomie et Perception
-- Action et Communication
-- Modèle EIO
-
-### Chapitre III - Types d'Agents
-- Agents Réactifs
-- Agents avec État (Stateful)
-- Agents Cognitifs (BDI)
-
-### Chapitre IV - JADE
-- Architecture de la plateforme
-- AMS et DF
-- Communication ACL/FIPA
-
-### Chapitre V - Communication
-- Stigmergie
-- Télémétrie
-- FIPA-ACL
-
-### Chapitre VI - Agentic AI
-- IA Générative & Prompt Engineering
-- RAG (Retrieval-Augmented Generation)
-- Architecture Mind + Body
-- ReAct Pattern
-- LangChain vs LangGraph
-- Model Context Protocol (MCP)
-
----
-
-## 🛠️ Stack Technique
-
-| Technologie | Usage |
-|------------|-------|
-| **React 18** | Framework UI |
-| **Vite** | Build tool |
-| **Tailwind CSS** | Styling |
-| **Lucide React** | Icônes |
-| **Vercel** | Déploiement |
-
----
-
-## 📦 Installation
+Prérequis : Node.js et npm.
 
 ```bash
-# Cloner le projet
 git clone https://github.com/gueddourikhawla-lgtm/hub-sma.git
-
-# Accéder au dossier
 cd hub-sma
-
-# Installer les dépendances
 npm install
-
-# Lancer en développement
 npm run dev
+```
+
+Autres scripts disponibles : `npm run build` et `npm run preview`.
+
+## Limites
+
+- Ressource pédagogique de présentation des concepts ; le dépôt ne contient pas d'implémentation JADE ou multi-agents exécutable.
+- Les sujets d'IA agentique évoluent vite : vérifier les documentations officielles pour les versions récentes.
+
+## Auteure
+
+Khawla Gueddouri — élève ingénieure en Robotique et Objets Connectés (ENIAD, Berkane).
